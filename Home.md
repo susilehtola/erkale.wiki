@@ -117,7 +117,7 @@ There are interfaces of ERKALE to other codes as well. Currently there is a tool
 
 ## Installation ##
 
-You should be able to install ERKALE (and its prerequisites) on any modern `*`nix, MacOS or Windows computer.
+You should be able to install ERKALE (and its prerequisites) on any modern \*nix, MacOS or Windows computer.
 
 ### Completeness-optimization tools ###
 
