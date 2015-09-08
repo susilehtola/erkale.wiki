@@ -163,16 +163,16 @@ To compile ERKALE you need
   * [Armadillo](http://arma.sourceforge.net/)
 and
   * a LAPACK library such as [ATLAS](http://math-atlas.sourceforge.net/).
-  * the [subversion](http://subversion.apache.org/) client
+  * the [git](https://git-scm.com/) client
 
 
 If you are running a Fedora system you can get all of these by running
 ```
- # yum -y install atlas-devel gsl-devel hdf5-devel libint-devel libxc-devel subversion
+ # yum -y install atlas-devel gsl-devel hdf5-devel libint-devel libxc-devel git
 ```
 For Debian/Ubuntu you need to run
 ```
- # apt-get -y install libatlas-base-dev libgsl0-dev libhdf5-dev libint-dev libxc-dev subversion
+ # apt-get -y install libatlas-base-dev libgsl0-dev libhdf5-dev libint-dev libxc-dev git
 ```
 You will then have to install the Armadillo template library by hand.
 
@@ -197,7 +197,7 @@ First of all, to use ERKALE in Windows, you need to install [Cygwin](http://www.
   * libhdf5-devel
   * liblapack-devel
   * wget
-  * subversion
+  * git
   * cmake
   * make
   * patch
