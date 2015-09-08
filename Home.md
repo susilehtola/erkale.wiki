@@ -33,7 +33,7 @@ as well.
 There is a [Users' Guide](http://theory.physics.helsinki.fi/~jzlehtol/erkale/doc/userguide.pdf) and a [list of available functionals](http://theory.physics.helsinki.fi/~jzlehtol/erkale/doc/functionals.pdf).
 
 ## Performance ##
-These are some typical figures on the speed of ERKALE on an 12-core system for water clusters of increasing size, using the 6-31G`**` basis and the PBE exchange-correlation functionals with density fitting.
+These are some typical figures on the speed of ERKALE on an 12-core system for water clusters of increasing size, using the 6-31G\*\* basis and the PBE exchange-correlation functionals with density fitting.
 
 | **Nmol** | **Nbf** | **t** (1 core) | **t** (12 cores) |
 |:---------|:--------|:---------------|:-----------------|
