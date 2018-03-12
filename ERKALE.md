@@ -1,8 +1,5 @@
 ## What is ERKALE? ##
-ERKALE is a quantum chemistry program used to solve the electronic structure of atoms, molecules and molecular clusters. It was originally developed at the University of Helsinki, and is currently developed at UC Berkeley.
-
-The original purpose of ERKALE is the computation of x-ray properties, such as
-ground-state electron momentum densities and Compton profiles, and core (x-ray absorption and  x-ray Raman scattering) and valence electron excitation spectra of atoms and molecules. Subsequently, it has gained unique functionalities for basis set development as well as self-interaction corrected density-functional theory calculations.
+ERKALE is a quantum chemistry program used to solve the electronic structure of atoms, molecules and molecular clusters. It was originally developed at the University of Helsinki for the computation of x-ray properties, such as ground-state electron momentum densities and Compton profiles, and core (x-ray absorption and x-ray Raman scattering) and valence electron excitation spectra of atoms and molecules. Subsequently, it has gained unique functionalities for basis set development as well as self-interaction corrected density-functional theory calculations.
 
 
 ## Why use ERKALE? ##
@@ -33,7 +30,7 @@ as well.
 There is a [Users' Guide](http://theory.physics.helsinki.fi/~jzlehtol/erkale/doc/userguide.pdf) and a [list of available functionals](http://theory.physics.helsinki.fi/~jzlehtol/erkale/doc/functionals.pdf).
 
 ## Performance ##
-These are some typical figures on the speed of ERKALE on an 12-core system for water clusters of increasing size, using the 6-31G\*\* basis and the PBE exchange-correlation functionals with density fitting.
+These are some typical figures on the speed of ERKALE on an 12-core system for water clusters of increasing size, using the 6-31G\*\* basis and the PBE exchange-correlation functionals with density fitting. **These timings are severely outdated!**
 
 | **Nmol** | **Nbf** | **t** (1 core) | **t** (12 cores) |
 |:---------|:--------|:---------------|:-----------------|
