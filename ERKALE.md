@@ -27,7 +27,7 @@ as well.
 > J. Lehtola et al., ["ERKALE — A Flexible Program Package for X-ray Properties of Atoms and Molecules"](http://onlinelibrary.wiley.com/doi/10.1002/jcc.22987/abstract), J. Comp. Chem. 33, 1572 (2012).
 
 ## Documentation ##
-There is a [Users' Guide](http://theory.physics.helsinki.fi/~jzlehtol/erkale/doc/userguide.pdf) and a [list of available functionals](http://theory.physics.helsinki.fi/~jzlehtol/erkale/doc/functionals.pdf).
+There is a [Users' Guide](https://github.com/susilehtola/erkale/blob/master/doc/userguide.pdf) included in the repository. The [list of available functionals](http://www.tddft.org/programs/libxc/functionals/) is determined by the version of libxc the program is linked to.
 
 ## Performance ##
 These are some typical figures on the speed of ERKALE on an 12-core system for water clusters of increasing size, using the 6-31G\*\* basis and the PBE exchange-correlation functionals with density fitting. **These timings are severely outdated!**
@@ -116,39 +116,6 @@ There are interfaces of ERKALE to other codes as well. Currently there is a tool
 
 You should be able to install ERKALE (and its prerequisites) on any modern \*nix, MacOS or Windows computer.
 
-### Completeness-optimization tools ###
-
-You can use ERKALE's completeness-optimization routines without having to compile the whole of ERKALE itself. Get the completeness tools [here](http://theory.physics.helsinki.fi/~jzlehtol/erkale/erkale-bastool.tgz). To compile you need a C++ compiler, a LAPACK library and GSL.
-
-
-### Linux, precompiled packages ###
-If you are running Fedora or Red Hat Enterprise 6 (or one of its clones such as CentOS or Scientific Linux), you can use the precompiled packages.
-
-First, configure your system. On Fedora, run (as root)
-```
- # wget -O /etc/yum.repos.d/erkale.repo http://theory.physics.helsinki.fi/~jzlehtol/erkale/erkale-fedora.repo
-```
-On RHEL, you need to run
-```
- # wget -O /etc/yum.repos.d/erkale.repo http://theory.physics.helsinki.fi/~jzlehtol/erkale/erkale-el.repo
-```
-instead.
-
-Then, simply install ERKALE using yum:
-```
- # yum install erkale
-```
-You can then run ERKALE with
-```
- $ erkale input
-```
-for the sequential version, or
-```
- $ erkale_omp input
-```
-for the parallellized version.
-
-
 ### Linux, from source ###
 To compile ERKALE you need
   * a C++ compiler ([G++](http://gcc.gnu.org/) is recommended, any recent version should be fine)
@@ -177,12 +144,6 @@ We have also supplied a script that can be used to compile ERKALE, and if wanted
 [http://erkale.googlecode.com/svn/trunk/compile.sh](http://erkale.googlecode.com/svn/trunk/compile.sh)
 
 If you don't have all of the prerequirements installed (as with the instructions above), or you wish to use a newer version of some library (foo), you can toggle compiling of the prerequirements by toggling the system\_foo variable in the compile script.
-
-### Windows, from binary ###
-
-First of all, to use ERKALE in Windows, you need to install [Cygwin](http://www.cygwin.com/).
-
-For ease of use, I have compiled a ready-to-use version of ERKALE to be installed in Cygwin. The tarballs are available [here](http://theory.physics.helsinki.fi/~jzlehtol/erkale/windows).
 
 ### Windows, from source ###
 
